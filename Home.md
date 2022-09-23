@@ -7,4 +7,7 @@ There are two things that make BidLite special:
 1) BidLite can be used to bid a job in about 10 seconds or less. Greatly decreasing time to produce bids for companies. The trade for this speed is accuracy.
 2) To combat the potential inaccuracy of BidLite, each time a completed job is entered into the BidLite database by the user, BidLite will become more and more accurate over time.
 
+Checkout the app's features [here](https://github.com/jvos415/BidLite/wiki/Database-Schema)!
+Checkout the app's database schema [here](https://github.com/jvos415/BidLite/wiki/Features)!
+
 Happy Bidding!
